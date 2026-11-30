@@ -14,6 +14,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Review dependency changes
-        uses: actions/dependency-review-action@2f920dad77d7f4f2ea876b66287b896de40dda79
+        uses: actions/dependency-review-action@789feb0d345fabae66e2f42aa6c3e49ff814c35a
         with:
           fail-on-severity: high
